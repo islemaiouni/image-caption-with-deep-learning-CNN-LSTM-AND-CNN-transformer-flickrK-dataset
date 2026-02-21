@@ -1,0 +1,1 @@
+to open the code in google without rendering problem cause tvhe huge nootbook size you can use nbviewer https://nbviewer.org/github/islemaiouni/image-caption-with-deep-learning-CNN-LSTM-AND-CNN-transformer-flickrK-dataset/blob/main/image-captioning-lstm-cnn%20%2816%29.ipynb       
